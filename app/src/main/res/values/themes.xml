@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.FloatingTube" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#E50914</item>
+        <item name="android:statusBarColor">#121212</item>
+    </style>
+</resources>
